@@ -4,6 +4,9 @@ Dungeon crawler built with Actionscript 3
 
 Game Design Document v1.0
 
+[[https://github.com/marcelolaborda/Orion/blob/master/images/Screenshot1.jpg|alt=Screenshot1]]
+[[https://github.com/marcelolaborda/Orion/blob/master/images/Screenshot2.jpg|alt=Screenshot2]]
+
 ## Game Overview
 
 ### Game Concept
